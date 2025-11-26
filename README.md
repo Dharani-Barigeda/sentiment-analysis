@@ -74,8 +74,6 @@ sentiment-analysis/
 ├── app.py                      # Main Flask application file
 ├── sentiment.py                # Sentiment analysis logic and model training
 ├── requirements.txt            # Python dependencies
-├── model.pkl                   # Trained SVM model (generated after training)
-├── vectorizer.pkl              # TF-IDF vectorizer (generated after training)
 ├── data/
 │   ├── sentimentdataset.csv    # Training dataset
 │   └── sentimentanalysis_results.csv  # Analysis results
