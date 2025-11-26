@@ -159,6 +159,9 @@ To train or retrain the sentiment analysis model:
 
 The model evaluation metrics (accuracy, precision, recall, F1-score) are displayed when training the model. These metrics are calculated using the training dataset and provide insights into the model's performance.
 
+<img width="489" height="131" alt="image" src="https://github.com/user-attachments/assets/d72bcce8-571f-4b1e-8076-f275499603ac" />
+
+
 ## Contributing
 
 Contributions are welcome! If you'd like to contribute:
@@ -168,10 +171,6 @@ Contributions are welcome! If you'd like to contribute:
 3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
-
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
 
 ## Author
 
