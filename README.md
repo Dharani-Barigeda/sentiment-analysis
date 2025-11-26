@@ -155,11 +155,12 @@ To train or retrain the sentiment analysis model:
 - **pandas**: Data manipulation and analysis
 - **HTML/CSS/JavaScript**: Frontend development
 
-## Model Performance
+## Result
 
 The model evaluation metrics (accuracy, precision, recall, F1-score) are displayed when training the model. These metrics are calculated using the training dataset and provide insights into the model's performance.
 
 <img width="489" height="131" alt="image" src="https://github.com/user-attachments/assets/d72bcce8-571f-4b1e-8076-f275499603ac" />
+<img width="1001" height="791" alt="image" src="https://github.com/user-attachments/assets/e29f7d7e-329c-44f2-b1ea-1870a0c3835e" />
 
 
 ## Contributing
